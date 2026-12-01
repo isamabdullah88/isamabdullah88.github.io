@@ -11,22 +11,22 @@ const projects = [
     links: { github: 'https://github.com/isamabdullah88/DSpinGNN' }
   },
   {
-    title: 'SpinDFT',
-    description: 'An automated, crash-proof HPC orchestrator integrating Quantum ESPRESSO, Wannier90, and TB2J for high-throughput data generation.',
-    tags: ['Python', 'HPC', 'Quantum ESPRESSO', 'Wannier90', 'TB2J'],
-    links: { github: 'https://github.com/isamabdullah88/SpinDFT' }
-  },
-  {
     title: 'Phystrackx',
     description: 'An independent, proprietary scientific tracking suite engineered for experimental physical laboratories. Streamlines sub-millisecond video tracking, real-time trajectory visualization, and high-frequency data acquisition.',
     tags: ['Computer Vision', 'Data Acquisition', 'GUI Design', 'C++ / Python'],
     links: { github: 'https://github.com/isamabdullah88/phystrackx' }
   },
   {
-    title: 'NequIP (From Scratch)',
-    description: 'A clean, modular reproduction of NequIP (E(3)-equivariant neural network for interatomic potentials) developed completely from scratch using PyTorch and the e3nn library. Built to deeply understand equivariant linear layers (o3 Linear) and tensor products.',
+    title: 'Visual Inertial Odometry (VIO)',
+    description: 'An open-source implementation of Visual Inertial Odometry (VIO) algorithm, fusing camera and IMU data to estimate the position and orientation of a mobile platform.',
     tags: ['PyTorch', 'e3nn', 'Equivariant ML'],
     links: { github: 'https://github.com/isamabdullah88/NequIP' }
+  },
+  {
+    title: 'SpinDFT',
+    description: 'An automated, crash-proof HPC orchestrator integrating Quantum ESPRESSO, Wannier90, and TB2J for high-throughput data generation.',
+    tags: ['Python', 'HPC', 'Quantum ESPRESSO', 'Wannier90', 'TB2J'],
+    links: { github: 'https://github.com/isamabdullah88/SpinDFT' }
   }
 ];
 
